@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Project preview">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141210"/>
+      <stop offset="1" stop-color="#0c0b0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <rect x="70" y="70" width="1060" height="610" rx="28" fill="#1b1815" stroke="rgba(255,236,210,0.16)"/>
+  <rect x="120" y="140" width="520" height="36" rx="12" fill="rgba(246,195,93,0.20)"/>
+  <rect x="120" y="205" width="740" height="22" rx="11" fill="rgba(255,236,210,0.14)"/>
+  <rect x="120" y="242" width="680" height="22" rx="11" fill="rgba(255,236,210,0.12)"/>
+  <rect x="120" y="279" width="620" height="22" rx="11" fill="rgba(255,236,210,0.10)"/>
+  <rect x="120" y="350" width="420" height="220" rx="18" fill="rgba(248,225,180,0.10)" stroke="rgba(246,195,93,0.22)"/>
+  <rect x="565" y="350" width="465" height="60" rx="18" fill="rgba(255,236,210,0.10)"/>
+  <rect x="565" y="430" width="465" height="60" rx="18" fill="rgba(255,236,210,0.08)"/>
+  <rect x="565" y="510" width="300" height="60" rx="18" fill="rgba(246,195,93,0.16)" stroke="rgba(246,195,93,0.28)"/>
+  <text x="120" y="110" fill="#f2efe8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="28" font-weight="700">Project Placeholder</text>
+  <text x="120" y="640" fill="#bfb6aa" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="18">Replace with your screenshot in /images</text>
+</svg>

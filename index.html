@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio</title>
+        <meta name="description" content="Personal portfolio website" />
+
+        <script>
+            document.documentElement.classList.add('js');
+        </script>
+
+        <link rel="stylesheet" href="style.css" />
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="header" id="top">
+            <div class="container header__inner">
+                <a class="logo" href="#home" aria-label="Go to Home">
+                    <span class="logo__mark">WG</span>
+                    <span class="logo__text">Portfolio</span>
+                </a>
+
+                <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <i class="bx bx-menu" aria-hidden="true"></i>
+                </button>
+
+                <nav class="nav" id="site-nav" aria-label="Primary">
+                    <a class="nav__link" href="#home">Home</a>
+                    <a class="nav__link" href="#about">About</a>
+                    <a class="nav__link" href="#skills">Skills</a>
+                    <a class="nav__link" href="#projects">Projects</a>
+                    <a class="nav__link" href="#contact">Contact</a>
+                </nav>
+                
+            </div>
+        </header>
+
+        <main id="main">
+            <section class="section hero" id="home" aria-label="Hero">
+                <div class="container hero__grid">
+                    <div class="hero__text" data-reveal>
+                        <p class="eyebrow">Hello, I’m</p>
+                        <h1 class="hero__title">Wenibrando Amorin Balbuena Jr.</h1>
+                        <p class="hero__subtitle"><span class="typing" data-typing>Frontend Developer • UI Builder • Problem Solver</span></p>
+
+                        <div class="hero__cta">
+                            <a class="btn btn--primary" href="#projects" data-ripple>View Projects</a>
+                            <a class="btn btn--ghost" href="#contact" data-ripple>Contact Me</a>
+                        </div>
+                    </div>
+
+                    <div class="hero__media">
+                        <div class="avatar">
+                            <img
+                                src="images/612513185_1445617613925626_2644726261388726937_n.jpg"
+                                alt="Portrait photo"
+                                loading="lazy"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="about" aria-label="About">
+                <div class="container about">
+                    <div class="about__media" data-reveal>
+                        <img
+                            class="about__img"
+                            src="images/612513185_1445617613925626_2644726261388726937_n.jpg"
+                            alt="Workspace / lifestyle photo"
+                            loading="lazy"
+                        />
+                    </div>
+                    <div class="about__text" data-reveal>
+                        <h2 class="section__title">About</h2>
+                        <p class="section__lead">
+                            I build fast, accessible, and responsive interfaces. I like clean layouts, clear typography, and code that’s easy to maintain.
+                        </p>
+                        <ul class="bullets">
+                            <li>Responsive layouts (mobile-first)</li>
+                            <li>Accessible HTML semantics</li>
+                            <li>Reusable CSS components</li>
+                            <li>Vanilla JavaScript interactions</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="skills" aria-label="Skills">
+                <div class="container">
+                    <h2 class="section__title">Skills</h2>
+                    <p class="section__lead">A focused toolkit for building modern web pages.</p>
+
+                    <div class="grid grid--3">
+                        <article class="card" data-reveal>
+                            <div class="card__icon"><i class="bx bxl-html5" aria-hidden="true"></i></div>
+                            <h3 class="card__title">HTML</h3>
+                            <p class="card__text">Semantic structure, SEO-friendly pages, accessible markup.</p>
+                        </article>
+                        <article class="card" data-reveal>
+                            <div class="card__icon"><i class="bx bxl-css3" aria-hidden="true"></i></div>
+                            <h3 class="card__title">CSS</h3>
+                            <p class="card__text">Responsive layouts, modern components, clean design systems.</p>
+                        </article>
+                        <article class="card" data-reveal>
+                            <div class="card__icon"><i class="bx bxl-javascript" aria-hidden="true"></i></div>
+                            <h3 class="card__title">JavaScript</h3>
+                            <p class="card__text">UI interactions, form handling, DOM updates, small utilities.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="projects" aria-label="Projects">
+                <div class="container">
+                    <h2 class="section__title">Projects</h2>
+                  
+
+                    <div class="grid grid--3">
+                        <article class="project" data-reveal>
+                            <img class="project__img" src="images/Screenshot 2026-05-20 005340.png" alt="Project preview" loading="lazy" />
+                            <div class="project__body">
+                                <h3 class="project__title">Landing Page</h3>
+                                <p class="project__text">A clean landing page layout with responsive sections and a strong call-to-action.</p>
+                                <div class="project__tags">
+                                    <span class="tag">HTML</span><span class="tag">CSS</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project" data-reveal>
+                            <img class="project__img" src="images/Screenshot 2026-03-15 191206.png" alt="Project preview placeholder" loading="lazy" />
+                            <div class="project__body">
+                                <h3 class="project__title">Enrollment System</h3>
+                                <p class="project__text"> A react frontend dashboard that consumes a Laravel REST API.
+ .</p>
+                                <div class="project__tags">
+                                    <span class="tag">CSS</span><span class="tag">UI</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project" data-reveal>
+                            <img class="project__img" src="" alt="Project preview placeholder" loading="lazy" />
+                            <div class="project__body">
+                                <h3 class="project__title">Contact Form</h3>
+                                <p class="project__text">Client-side validation and a simple mailto workflow for static hosting.</p>
+                                <div class="project__tags">
+                                    <span class="tag">JavaScript</span><span class="tag">Forms</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="contact" aria-label="Contact">
+                <div class="container contact">
+                    <div class="contact__text" data-reveal>
+                        <h2 class="section__title">Contact</h2>
+                        <p class="section__lead">Want to work together? Send a message.</p>
+
+                        <div class="contact__social" aria-label="Social links">
+                            <a class="social__link" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-ripple>
+                                <i class='bx bxl-facebook' aria-hidden="true"></i>
+                            </a>
+                            <a class="social__link" href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter" data-ripple>
+                                <i class='bx bxl-twitter' aria-hidden="true"></i>
+                            </a>
+                            <a class="social__link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-ripple>
+                                <i class='bx bxl-instagram' aria-hidden="true"></i>
+                            </a>
+                            <a class="social__link" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-ripple>
+                                <i class='bx bxl-github' aria-hidden="true"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__items">
+                            <p class="contact__item"><i class="bx bx-envelope" aria-hidden="true"></i> <span id="email-text">you@example.com</span></p>
+                            <p class="contact__item"><i class="bx bx-map" aria-hidden="true"></i> Your City</p>
+                        </div>
+                    </div>
+
+                    <form class="form" id="contact-form" novalidate data-reveal>
+                        <label class="field">
+                            <span class="field__label">Name</span>
+                            <input class="field__input" name="name" autocomplete="name" required />
+                            <span class="field__error" data-error-for="name"></span>
+                        </label>
+
+                        <label class="field">
+                            <span class="field__label">Email</span>
+                            <input class="field__input" type="email" name="email" autocomplete="email" required />
+                            <span class="field__error" data-error-for="email"></span>
+                        </label>
+
+                        <label class="field">
+                            <span class="field__label">Message</span>
+                            <textarea class="field__input field__input--textarea" name="message" rows="5" required></textarea>
+                            <span class="field__error" data-error-for="message"></span>
+                        </label>
+
+                        <button class="btn btn--primary" type="submit" data-ripple>Send</button>
+                       
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <script src="script.js" defer></script>
+    </body>
+</html>
+    
